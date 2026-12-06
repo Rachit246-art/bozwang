@@ -1,0 +1,157 @@
+.bw-nd-body {
+  padding: 40px 0 80px;
+  background: #ffffff;
+}
+
+.bw-nd-container {
+  max-width: 980px;
+}
+
+.bw-nd-breadcrumb {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.bw-nd-breadcrumb a:hover {
+  color: var(--site-color);
+}
+
+.bw-nd-title {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  color: #222222;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.bw-nd-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  color: #888888;
+  margin-bottom: 24px;
+}
+
+.bw-nd-callout {
+  background: #fffcf2;
+  border-left: 4px solid var(--accent-gold);
+  padding: 16px 20px;
+  font-size: 15px;
+  color: #444444;
+  line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+.bw-nd-hero-img {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.bw-nd-hero-img img {
+  margin: 0 auto;
+  max-height: 460px;
+  border: 1px solid #eeeeee;
+}
+
+.bw-nd-content h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--site-color);
+  margin: 24px 0 12px;
+}
+
+.bw-nd-content p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: #444444;
+  margin-bottom: 16px;
+}
+
+.bw-nd-content ul {
+  list-style: disc;
+  padding-left: 22px;
+  margin-bottom: 20px;
+  color: #444444;
+  line-height: 1.8;
+}
+
+.bw-nd-section {
+  margin-top: 42px;
+  padding-top: 28px;
+  border-top: 1px solid #eeeeee;
+}
+
+.bw-nd-section h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 18px;
+}
+
+.bw-nd-related-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.bw-nd-related-news {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bw-nd-related-news a {
+  color: var(--site-color);
+  font-size: 15px;
+}
+
+.bw-nd-related-news a:hover {
+  text-decoration: underline;
+}
+
+.bw-nd-comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bw-nd-comment-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.bw-nd-comment-form input,
+.bw-nd-comment-form textarea {
+  border: 1px solid #dddddd;
+  padding: 10px 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.bw-nd-comment-msg {
+  font-size: 14px;
+  color: var(--site-color);
+}
+
+.bw-nd-comments-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bw-nd-comment-item {
+  background: #f9f9f9;
+  padding: 12px 16px;
+  border-left: 3px solid var(--site-color);
+}
+
+@media (max-width: 767px) {
+  .bw-nd-related-products,
+  .bw-nd-comment-row {
+    grid-template-columns: 1fr;
+  }
+}

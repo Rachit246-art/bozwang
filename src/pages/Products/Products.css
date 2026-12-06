@@ -1,0 +1,133 @@
+.bw-products-body {
+  padding: 40px 0 80px;
+  background: #ffffff;
+}
+
+.bw-products-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.bw-products-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #eeeeee;
+  margin-bottom: 20px;
+}
+
+.bw-products-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bw-heading-bar {
+  width: 4px;
+  height: 20px;
+  background-color: var(--site-color);
+  display: inline-block;
+}
+
+.bw-products-heading h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.bw-view-toggles {
+  display: flex;
+  gap: 8px;
+}
+
+.bw-view-toggles button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #dddddd;
+  background: #ffffff;
+  color: #666666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.bw-view-toggles button.active {
+  border-color: var(--site-color);
+  color: var(--site-color);
+  background: #f3f7ff;
+}
+
+.bw-category-intro {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #555555;
+  background: #f8f9fc;
+  padding: 16px 20px;
+  border-left: 3px solid var(--site-color);
+  margin-bottom: 20px;
+}
+
+.bw-products-search {
+  display: flex;
+  margin-bottom: 28px;
+}
+
+.bw-products-search input {
+  flex: 1;
+  height: 44px;
+  border: 1px solid #dddddd;
+  border-right: none;
+  padding: 0 16px;
+  font-size: 14px;
+  outline: none;
+}
+
+.bw-products-search button {
+  width: 64px;
+  height: 44px;
+  background-color: var(--site-color);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.bw-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.bw-products-grid.is-list {
+  grid-template-columns: 1fr;
+}
+
+.bw-no-products {
+  padding: 40px;
+  text-align: center;
+  color: #666666;
+  border: 1px dashed #dddddd;
+}
+
+@media (max-width: 1199px) {
+  .bw-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  .bw-products-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .bw-products-grid {
+    grid-template-columns: 1fr;
+  }
+}

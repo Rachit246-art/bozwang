@@ -1,0 +1,235 @@
+.bw-footer {
+  background-color: #2b2b2b;
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.bw-footer-overlay {
+  background: rgba(34, 34, 34, 0.72);
+  padding: 65px 0 25px;
+}
+
+.bw-footer-top {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 50px;
+  align-items: start;
+  padding-bottom: 45px;
+}
+
+.bw-footer-logo {
+  margin-bottom: 24px;
+}
+
+.bw-footer-logo img {
+  max-height: 58px;
+  width: auto;
+}
+
+.bw-footer-statement {
+  font-size: 14px;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 32px;
+}
+
+.bw-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.bw-social-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--site-color);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.bw-social-circle:hover {
+  transform: translateY(-3px);
+  background-color: #245cc2;
+  color: #ffffff;
+}
+
+.bw-social-yt {
+  font-size: 9px;
+  line-height: 1.05;
+  text-align: center;
+}
+
+/* Footer Form */
+.bw-footer-form {
+  margin-top: 24px;
+}
+
+.bw-footer-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 20px;
+}
+
+.bw-footer-form-grid input {
+  width: 100%;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.bw-footer-form-grid input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.bw-footer-form-grid input:focus {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.bw-captcha-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.bw-captcha-field input {
+  padding-right: 95px;
+}
+
+.bw-captcha-badge {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  bottom: 4px;
+  padding: 0 10px;
+  background: #f5efe6;
+  color: #2d5a3c;
+  border: none;
+  border-radius: 20px;
+  font-family: monospace;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.bw-footer-submit {
+  height: 40px;
+  background-color: var(--site-color);
+  color: #ffffff;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.bw-footer-submit:hover {
+  background-color: var(--site-color-dark);
+}
+
+.bw-form-status {
+  margin-top: 12px;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.bw-form-status.error {
+  background: rgba(220, 53, 69, 0.25);
+  color: #ffd0d5;
+}
+
+.bw-form-status.success {
+  background: rgba(40, 167, 69, 0.25);
+  color: #d4edda;
+}
+
+/* Bottom Bar */
+.bw-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  padding-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.bw-footer-contact-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.bw-footer-contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.bw-footer-contact-links a:hover {
+  color: var(--accent-gold);
+}
+
+.bw-footer-legal {
+  text-align: right;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.bw-footer-legal-links {
+  margin-top: 6px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.bw-footer-legal-links a {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.bw-footer-legal-links a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 991px) {
+  .bw-footer-top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .bw-footer-legal {
+    text-align: left;
+  }
+
+  .bw-footer-legal-links {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 576px) {
+  .bw-footer-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,176 @@
+.bw-faq-service {
+  padding: 50px 0 55px;
+  background: #ffffff;
+}
+
+.bw-faq-service-heading {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--site-color);
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.bw-service-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.bw-service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.bw-service-card.is-alt {
+  flex-direction: column-reverse;
+  margin-top: 24px;
+}
+
+.bw-service-icon-box {
+  width: 82px;
+  height: 82px;
+  border-radius: 16px;
+  background-color: #f0f4fa;
+  color: var(--site-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bw-service-card:hover .bw-service-icon-box {
+  transform: translateY(-4px);
+  background-color: var(--site-color);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(26, 70, 149, 0.2);
+}
+
+.bw-service-card p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #333333;
+}
+
+/* Alternating Split Q&A Cards */
+.bw-faq-qa-section {
+  padding: 10px 0 80px;
+  background: #ffffff;
+}
+
+.bw-faq-cards-wrap {
+  max-width: 1120px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bw-faq-split-card {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  min-height: 190px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.bw-faq-split-card.is-reversed {
+  grid-template-columns: 58% 42%;
+}
+
+.bw-faq-q-box {
+  position: relative;
+  background-color: var(--site-color);
+  color: #ffffff;
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bw-faq-q-watermark {
+  position: absolute;
+  top: 12px;
+  left: 26px;
+  font-family: var(--font-heading);
+  font-size: 86px;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.14);
+  user-select: none;
+}
+
+.bw-faq-q-box h3 {
+  position: relative;
+  z-index: 1;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #ffffff;
+}
+
+.bw-faq-a-box {
+  position: relative;
+  background-color: #eff2f7;
+  color: #444444;
+  padding: 36px 44px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bw-faq-quote-watermark {
+  position: absolute;
+  top: 10px;
+  font-family: Georgia, serif;
+  font-size: 130px;
+  line-height: 1;
+  color: rgba(26, 70, 149, 0.12);
+  user-select: none;
+}
+
+.bw-faq-quote-watermark.right {
+  right: 32px;
+}
+
+.bw-faq-quote-watermark.left {
+  left: 32px;
+}
+
+.bw-faq-a-box p {
+  position: relative;
+  z-index: 1;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444444;
+}
+
+@media (max-width: 1199px) {
+  .bw-service-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .bw-service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bw-service-card.is-alt {
+    flex-direction: column;
+    margin-top: 0;
+  }
+
+  .bw-faq-split-card,
+  .bw-faq-split-card.is-reversed {
+    grid-template-columns: 1fr;
+  }
+
+  .bw-faq-q-box,
+  .bw-faq-a-box {
+    padding: 28px 24px;
+  }
+}

@@ -1,0 +1,175 @@
+.bw-page-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.bw-page-banner--dark {
+  height: 360px;
+  background-color: #0b2c6b;
+  background-size: cover;
+  background-position: center;
+}
+
+.bw-page-banner-dark-overlay {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 42, 108, 0.88), rgba(16, 65, 150, 0.78));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.bw-banner-breadcrumb-light {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 12px;
+}
+
+.bw-banner-breadcrumb-light a:hover {
+  color: var(--accent-gold);
+}
+
+.bw-banner-breadcrumb-light .sep {
+  margin: 0 10px;
+}
+
+.bw-banner-title-white {
+  font-family: var(--font-heading);
+  font-size: 42px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* News Banner */
+.bw-page-banner--news {
+  height: 320px;
+  background: linear-gradient(110deg, #0b3d91 0%, #1d5bc6 48%, #4879d2 100%);
+}
+
+.bw-page-banner-news-overlay {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 75% 40%, rgba(255, 255, 255, 0.14), transparent 55%);
+  display: flex;
+  align-items: center;
+  padding-top: 70px;
+}
+
+.bw-banner-news-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.bw-quote-mark-bg {
+  font-family: Georgia, serif;
+  font-size: 160px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.2);
+  position: absolute;
+  left: 0;
+  top: -36px;
+  user-select: none;
+}
+
+.bw-banner-title-news {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+  padding-left: 36px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Dotted World Map Banner */
+.bw-page-banner--worldmap {
+  padding-top: 100px;
+  padding-bottom: 16px;
+  background-color: #ffffff;
+  background-image: radial-gradient(rgba(26, 70, 149, 0.14) 1.5px, transparent 1.5px);
+  background-size: 10px 10px;
+  background-position: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.bw-worldmap-inner {
+  position: relative;
+  min-height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bw-quote-mark-worldmap {
+  position: absolute;
+  left: 15px;
+  top: 20px;
+  font-family: Georgia, serif;
+  font-size: 160px;
+  line-height: 1;
+  color: rgba(26, 70, 149, 0.16);
+  user-select: none;
+}
+
+.bw-banner-title-blue {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--site-color);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.bw-worldmap-breadcrumb-row {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 10px;
+}
+
+.bw-worldmap-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.bw-pin-icon {
+  color: #666666;
+}
+
+.bw-worldmap-breadcrumb .current {
+  color: var(--site-color);
+}
+
+.bw-worldmap-breadcrumb a:hover {
+  color: var(--site-color);
+}
+
+@media (max-width: 767px) {
+  .bw-page-banner--dark,
+  .bw-page-banner--news {
+    height: 240px;
+  }
+
+  .bw-banner-title-white,
+  .bw-banner-title-news,
+  .bw-banner-title-blue {
+    font-size: 26px;
+  }
+
+  .bw-worldmap-inner {
+    min-height: 130px;
+  }
+
+  .bw-quote-mark-worldmap {
+    font-size: 96px;
+  }
+}
